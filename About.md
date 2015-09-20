@@ -1,6 +1,10 @@
 Interactive Cube is a project, by [Balandino Di Donato](http://www.balandinodidonato.com) and Per-Olov Jernberg, which was born during the [MTFScandi](http://musictechfest.net/category/umea/) [Hackathon](http://musictechfest.net/mtfhacks/).
 
+![](http://www.balandinodidonato.com/wp-content/uploads/2015/06/Screen-Shot-2015-06-01-at-02.51.43.png)
+
 Interactive Brick is a cube composed by 5 touch screens and the R-IoT device for manipulating audio through touch and gestures. The last face of the cube is left to hardware features such as usb, video, audio and power plugs.
+
+![](http://www.balandinodidonato.com/wp-content/uploads/2015/06/Screen-Shot-2015-06-01-at-03.39.15.png)
 
 Originally, Interactive Cube called CubeInSphere, it was composed by 5 LED screens and the R-IoT device. 
 The screens were displaying a sphere, which position was defined by the R-IoT orientation; instead size and colour driven respectively by the outgoing audio spectrum and amplitude.
@@ -11,4 +15,4 @@ The results of the audio manipulation was a mix, which was controlled by the R-I
 
 Today, the Interactive Cube development leads to the development of an interactive an open and hackable interactive device, controllable through touch and gesture.
 
-Interactive Cube is a project founded by the Music Bricks.
+Interactive Cube is a project founded by the [Music Bricks](http://musictechfest.net/musicbricks/).
