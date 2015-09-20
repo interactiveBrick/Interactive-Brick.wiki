@@ -1,1 +1,1 @@
-Interactive Cube is a project developed by [Balandino Di Donato](http://www.balandinodidonato.com) ([Itegra Lab](http://www.integra.io/lab)) and Per-Olov Jernberg (Spotify).
+Interactive Cube is a project developed by [Balandino Di Donato](http://www.balandinodidonato.com) ([Integra Lab](http://www.integra.io/lab)) and Per-Olov Jernberg (Spotify).
